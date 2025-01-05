@@ -14,7 +14,8 @@ Then you need to put:
 Then you need to create the config file for you gun.
 Create resources/data/[your mod id]/guns/[your gun name].json file
 
-`{
+`
+{
   "general": {
     "fireMode": ["ntgl:auto"],
     "fireTimer": 20,
@@ -40,4 +41,5 @@ Create resources/data/[your mod id]/guns/[your gun name].json file
   "textures": {
     "default" : "gunsmithing:gatling"
   }
-}`
+}
+`
