@@ -13,7 +13,7 @@ Then you need to put:
 
 Then you need to create the config file for you gun.
 Create resources/data/[your mod id]/guns/[your gun name].json file
-
+Config example:
 `{
   "general": {
     "fireMode": ["ntgl:auto"],
