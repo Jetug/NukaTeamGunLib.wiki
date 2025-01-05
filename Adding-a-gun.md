@@ -13,3 +13,31 @@ Then you need to put:
 
 Then you need to create the config file for you gun.
 Create resources/data/[your mod id]/guns/[your gun name].json file
+
+`{
+  "general": {
+    "fireMode": ["ntgl:auto"],
+    "fireTimer": 20,
+    "fullCharge": true,
+    "rate": 1,
+    "gripType": "ntgl:mini_gun",
+    "category": "heavy",
+    "maxAmmo": 100,
+    "reloadTime": 80,
+    "reloadAmount": 10,
+    "recoilAngle": 1.0,
+    "damage": 5.0,
+    "alwaysSpread": true,
+    "spread": 6.0,
+    "ammo": [
+      "gunsmithing:round7mm"
+    ]
+  },
+  "sounds": {
+    "fire": "gunsmithing:item.minigun.fire",
+    "reload": "gunsmithing:item.minigun.reload"
+  },
+  "textures": {
+    "default" : "gunsmithing:gatling"
+  }
+}`
