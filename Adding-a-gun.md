@@ -1,4 +1,5 @@
-First of all you need to create a model for your gun. You can read how to make it here: https://wiki.azuredoom.com/readme-1/how-to-use-the-plugin 
+First of all you need to create a model for your gun.
+You can read how to make it here: https://wiki.azuredoom.com/readme-1/how-to-use-the-plugin 
 Examples of guns for NTGL: https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing
 
 Then you need to put:
