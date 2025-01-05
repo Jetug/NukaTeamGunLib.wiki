@@ -1,0 +1,9 @@
+First of all you need to create a model for your gun. You can read how to make it here: https://wiki.azuredoom.com/readme-1/how-to-use-the-plugin 
+Examples of guns for NTGL: https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing
+
+Then you need to put:
+ - model file in resources/assets/[your mod id]/geo/guns/;
+ - animation file in resources/assets/[your mod id]/animations/guns/;
+ - animation file in resources/assets/[your mod id]/textures/guns/[your gun name];
+
+![image](https://github.com/user-attachments/assets/86378d63-bbe4-4cd8-ad55-c3689f7e3193)
