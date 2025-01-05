@@ -7,6 +7,9 @@ Examples of guns for NTGL: https://drive.google.com/drive/folders/1rLPP5-h3PTB-k
 Then you need to put:
  - model file in resources/assets/[your mod id]/geo/guns/;
  - animation file in resources/assets/[your mod id]/animations/guns/;
- - animation file in resources/assets/[your mod id]/textures/guns/[your gun name];
+ - animation file in resources/assets/[your mod id]/textures/guns/[your gun name]/;
 
 ![image](https://github.com/user-attachments/assets/86378d63-bbe4-4cd8-ad55-c3689f7e3193)
+
+Then you need to create the config file for you gun.
+Create resources/data/[your mod id]/guns/[your gun name].json file
