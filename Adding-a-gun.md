@@ -35,3 +35,15 @@ Config example:
   }
 }`
 
+And finally register you gun in your item registry class
+`
+public class ModGuns {
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Gunsmithing.MOD_ID);
+
+    public static final RegistryObject<GunItem> GATLING = registerGun("gatling");
+
+    public static RegistryObject<GunItem> registerGun(String name) {
+        return ITEMS.register(name, () -> new GunItem(new Item.Properties().stacksTo(1)));
+    }
+}
+`
