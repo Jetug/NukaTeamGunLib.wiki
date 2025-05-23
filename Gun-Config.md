@@ -6,5 +6,5 @@ Let's look at each block.
 # General
 The general block contains information about how the gun should work. Let's look at all its fields.
 
-    "rate": 10 - how fast in tick should the gun shot
-    "gripType": "ntgl:one_handed",
+    "rate" - An integer value of how fast in tick should the gun shot
+    "gripType" - Responsible for the animation of holding weapons. Can take the following values: "ntgl:one_handed", "ntgl:two_handed", "ntgl:mini_gun", "ntgl:bazooka"
