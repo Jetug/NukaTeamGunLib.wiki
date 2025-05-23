@@ -12,7 +12,7 @@ The general block contains information about how the weapon should work. Let's l
     "fireMode" - String array value. Fire modes that this weapon has. Can take the following values: 
                  "ntgl:semi", "ntgl:auto", "ntgl:burst"(burst mode not is working yet)
     "ammo" - String array value. Ammo that this weapon can take.
-
+    "category" - String value. Which tab to place the weapon in the workbench.
     "gripType" - Responsible for the animation of holding weapons. Can take the following values: 
                  "ntgl:one_handed", "ntgl:two_handed", "ntgl:mini_gun", "ntgl:bazooka"
 
