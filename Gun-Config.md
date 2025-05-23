@@ -15,13 +15,18 @@ The general block contains information about how the gun should work. Let's look
     "fullCharge": A boolean value indicating whether the fire button must be pressed for as 
                    long as specified by the "fireTimer" value to fire the weapon, or whether it can be released earlier.
                  Default value is false.
-    "enchantable" - A Boolean value indicating whether this weapon can be enchanted.
+    "enchantable" - Boolean value. If this weapon can be enchanted.
     "equipTime" - An integer value for how fast in ticks this gun should be equiped.
     "loadingType": Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
                     Can take the following values: "ntgl:per_cartridge", "ntgl:magazine",
-    "reloadTime" - An integer value for this gun reload duration.
+    "reloadAmount" Integer value. The amount of ammo to add to the weapon each reload cycle.
+    "reloadTime" - Integer value. Duration of this gun reload.
     "reloadStart" - Integer value. Duration of the initial reload phase.
     "reloadEnd" - Integer value. Duration of the final reload phase.
     "recoilAngle" - Float value. The amount of recoil this gun produces upon firing in degrees.
     "recoilKick" - Float value. The amount of kick this gun produces upon firing
+    "recoilAdsReduction" - Float value. The amount of reduction applied when aiming down this weapon's sight.
+    "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
+    "alwaysSpread": Boolean value. If this weapon should always spread its projectiles according to "spread" value.
+    "renderHud": Boolean value. Whether to render the gun hud when this gun in the hands.
     
