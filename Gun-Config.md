@@ -5,7 +5,7 @@ Let's look at each block.
 
 # General
 The general block contains information about how the weapon should work. Let's look at all its fields.
-    "general" {
+    "general" 
     "rate" - An integer value for how fast in ticks should the weapon shoot
     "damage" - A float value of damage caused by this weapon .
     "maxAmmo" - An integer value for the maximum capacity of the weapon.
