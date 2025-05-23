@@ -43,4 +43,4 @@ The general block contains information about how the weapon should work. Let's l
     "renderHud" - Boolean value. Whether to render the weapon hud when this weapon in the hands.
     "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
 
-    
+# Projectiles
