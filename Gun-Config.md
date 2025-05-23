@@ -14,7 +14,7 @@ The general block contains information about how the weapon should work. Let's l
                      "ntgl:semi", "ntgl:auto", "ntgl:burst"(burst mode not is working yet)
         "ammo" - String array value. Ammo that this weapon can take.
         "category" - String value. Which tab to place the weapon in the workbench.
-        "gripType" - Responsible for the animation of holding weapons. Can take the following values: 
+        "gripType" - String value. Responsible for the animation of holding weapons. Can take the following values: 
                  "ntgl:one_handed", "ntgl:two_handed", "ntgl:mini_gun", "ntgl:bazooka"
 
         "fireTimer": An integer value for how long (in ticks) the fire button must be pressed before the weapon will fire
@@ -24,9 +24,9 @@ The general block contains information about how the weapon should work. Let's l
         "oneTimeCharge" - Boolean value. Whether the fire delay should be applyed before every shot, or only one time when fire button being pressed. Works only with auto fire mode. 
 
         "enchantable" - Boolean value. If this weapon can be enchanted.
-        "equipTime" - An integer value for how fast in ticks this weapon should be equiped.
+        "equipTime" - Integer value. How fast in ticks this weapon can be equiped.
 
-        "loadingType": Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
+        "loadingType": String value. Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
                     Can take the following values: "ntgl:per_cartridge", "ntgl:magazine",
         "reloadAmount" Integer value. The amount of ammo to add to the weapon each reload cycle.
         "reloadTime" - Integer value. Duration of this weapon reload.
@@ -45,7 +45,21 @@ The general block contains information about how the weapon should work. Let's l
         "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
     }
 # Projectiles
+    The general block contains information about how projectile for each ammo that weapon takes should work.
 
     "projectiles"{
-        
+         "ntgl:round10mm": {
+              "damage": Float value. Damage multiplier.
+              "visible": Boolean value. Whether the projectile should be renered.
+              "size": Float value. The size of the projectile's hitbox.
+              "speed" Float value. Projectile's speed.
+              "damageReduceOverLife":  Boolean value. If the damage should reduce the further the projectile travels.
+              "gravity"  Boolean value. If gravity should be applied to the projectile
+              "magazineMode"  Boolean value. Should this weapon consume the durability of the ammo item or should it consume the item itself? 
+                              Default value is false.
+              "gravity"  Boolean value. If gravity should be applied to the projectile
+         }
+         "ntgl:round10mm_piercing": {
+              ...
+         }
     }
