@@ -7,4 +7,4 @@ Let's look at each block.
 The general block contains information about how the gun should work. Let's look at all its fields.
 
     "rate": 10 - how fast in tick should the gun shot
-
+    "gripType": "ntgl:one_handed",
