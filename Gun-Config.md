@@ -16,7 +16,7 @@ The general block contains information about how the weapon should work. Let's l
     "fullCharge": A boolean value indicating whether the fire button must be pressed for as 
                    long as specified by the "fireTimer" value to fire the weapon, or whether it can be released earlier.
                  Default value is false.
-    "oneTimeCharge" - Boolean value.
+    "oneTimeCharge" - Boolean value. Whether the fire delay should be applyed before every shot, or only one time when fire button being pressed. Works only with auto fire mode. 
 
     "enchantable" - Boolean value. If this weapon can be enchanted.
     "equipTime" - An integer value for how fast in ticks this weapon should be equiped.
