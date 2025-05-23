@@ -16,17 +16,21 @@ The general block contains information about how the gun should work. Let's look
                    long as specified by the "fireTimer" value to fire the weapon, or whether it can be released earlier.
                  Default value is false.
     "enchantable" - Boolean value. If this weapon can be enchanted.
-    "equipTime" - An integer value for how fast in ticks this gun should be equiped.
+    "equipTime" - An integer value for how fast in ticks this weapon should be equiped.
     "loadingType": Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
                     Can take the following values: "ntgl:per_cartridge", "ntgl:magazine",
     "reloadAmount" Integer value. The amount of ammo to add to the weapon each reload cycle.
-    "reloadTime" - Integer value. Duration of this gun reload.
+    "reloadTime" - Integer value. Duration of this weapon reload.
     "reloadStart" - Integer value. Duration of the initial reload phase.
     "reloadEnd" - Integer value. Duration of the final reload phase.
-    "recoilAngle" - Float value. The amount of recoil this gun produces upon firing in degrees.
-    "recoilKick" - Float value. The amount of kick this gun produces upon firing
+    "recoilAngle" - Float value. The amount of recoil this weapon produces upon firing in degrees.
+    "recoilKick" - Float value. The amount of kick this weapon produces upon firing
     "recoilAdsReduction" - Float value. The amount of reduction applied when aiming down this weapon's sight.
+    "recoilDurationOffset" - Float value. The duration offset for recoil. This reduces the duration of recoil animation
+    "projectileAmount": Integer value. The amount of projectiles this weapon fires.
     "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
     "alwaysSpread": Boolean value. If this weapon should always spread its projectiles according to "spread" value.
-    "renderHud": Boolean value. Whether to render the gun hud when this gun in the hands.
+    "renderHud" - Boolean value. Whether to render the weapon hud when this weapon in the hands.
+    "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
+
     
