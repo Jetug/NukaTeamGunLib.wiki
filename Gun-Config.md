@@ -1,5 +1,5 @@
 To setup your gun you need to write a gun config. 
-The config consists of several blocks: general{} textures{} sounds{} modules{}
+The config consists of several blocks: general{} projectiles{} textures{} sounds{} modules{}
 
 Let's look at each block.
 
@@ -66,3 +66,13 @@ The general block contains information about how the weapon should work. Let's l
               ...
          }
     }
+
+# Textures
+A weapon can have multiple textures, which will change depending on the string value of the "variant" tag in the item stack's NBT tag.
+You just need to write a list of IDs and assossiated with them texture locations, like this:
+
+"textures": {
+    "default" : "nukacraft:pistol10mm_default",
+    "blue"    : "nukacraft:pistol10mm_blue",
+    "black"   : "nukacraft:pistol10mm_black"
+  },
