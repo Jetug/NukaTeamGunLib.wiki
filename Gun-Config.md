@@ -49,15 +49,18 @@ The general block contains information about how the weapon should work. Let's l
 
     "projectiles"{
          "ntgl:round10mm": {
-              "damage": Float value. Damage multiplier.
-              "visible": Boolean value. Whether the projectile should be renered.
-              "size": Float value. The size of the projectile's hitbox.
-              "speed" Float value. Projectile's speed.
-              "damageReduceOverLife":  Boolean value. If the damage should reduce the further the projectile travels.
-              "gravity"  Boolean value. If gravity should be applied to the projectile
-              "magazineMode"  Boolean value. Should this weapon consume the durability of the ammo item or should it consume the item itself? 
+              "damage" - Float value. Damage multiplier.
+              "visible" - Boolean value. Whether the projectile should be renered.
+              "size" - Float value. The size of the projectile's hitbox.
+              "speed" - Float value. Projectile's speed.
+              "damageReduceOverLife" -  Boolean value. If the damage should reduce the further the projectile travels.
+              "gravity" - Boolean value. If gravity should be applied to the projectile.
+              "magazineMode" - Boolean value. Should this weapon consume the durability of the ammo item or should it consume the item itself? 
                               Default value is false.
-              "gravity"  Boolean value. If gravity should be applied to the projectile
+              "gravity" - Boolean value. If gravity should be applied to the projectile.
+              "life" - Boolean value. The amount of ticks before this projectile is removed.
+              "projectileAmount" - Integer value. The amount of projectiles this weapon fires.
+              "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
          }
          "ntgl:round10mm_piercing": {
               ...
