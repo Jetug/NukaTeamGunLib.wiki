@@ -45,3 +45,7 @@ The general block contains information about how the weapon should work. Let's l
         "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
     }
 # Projectiles
+
+    "projectiles"{
+        
+    }
