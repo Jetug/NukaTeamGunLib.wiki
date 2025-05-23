@@ -5,7 +5,7 @@ Let's look at each block.
 
 # General
 The general block contains information about how the weapon should work. Let's look at all its fields.
-
+    "general" {
     "rate" - An integer value for how fast in ticks should the weapon shoot
     "damage" - A float value of damage caused by this weapon .
     "maxAmmo" - An integer value for the maximum capacity of the weapon.
@@ -42,5 +42,5 @@ The general block contains information about how the weapon should work. Let's l
 
     "renderHud" - Boolean value. Whether to render the weapon hud when this weapon in the hands.
     "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
-
+    }
 # Projectiles
