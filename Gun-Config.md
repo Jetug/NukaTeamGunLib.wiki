@@ -77,3 +77,6 @@ You just need to write a list of IDs and assossiated with them texture locations
          "blue"    : "nukacraft:pistol10mm_blue",
          "black"   : "nukacraft:pistol10mm_black"
     }
+
+
+"nukacraft:pistol10mm_default" means that NTGL will look for the texture at the path attests/nukacraft/textures/guns/pistol10mm/pistol10mm_default.png
