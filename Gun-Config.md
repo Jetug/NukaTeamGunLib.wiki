@@ -4,14 +4,14 @@ The config consists of several blocks: general{} textures{} sounds{} modules{}
 Let's look at each block.
 
 # General
-The general block contains information about how the gun should work. Let's look at all its fields.
+The general block contains information about how the weapon should work. Let's look at all its fields.
 
-    "rate" - An integer value for how fast in ticks should the gun shoot
-    "damage" - A float value of damage caused by this gun.
+    "rate" - An integer value for how fast in ticks should the weapon shoot
+    "damage" - A float value of damage caused by this weapon .
     "gripType" - Responsible for the animation of holding weapons. Can take the following values: 
                  "ntgl:one_handed", "ntgl:two_handed", "ntgl:mini_gun", "ntgl:bazooka"
-    "maxAmmo" - An integer value for the maximum capacity of the gun
-    "fireTimer": An integer value for how long (in ticks) the fire button must be pressed before the gun will fire
+    "maxAmmo" - An integer value for the maximum capacity of the weapon.
+    "fireTimer": An integer value for how long (in ticks) the fire button must be pressed before the weapon will fire
     "fullCharge": A boolean value indicating whether the fire button must be pressed for as 
                    long as specified by the "fireTimer" value to fire the weapon, or whether it can be released earlier.
                  Default value is false.
