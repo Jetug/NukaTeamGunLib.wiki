@@ -7,41 +7,41 @@ Let's look at each block.
 The general block contains information about how the weapon should work. Let's look at all its fields.
 
     "general": {
-    "rate" - An integer value for how fast in ticks should the weapon shoot
-    "damage" - A float value of damage caused by this weapon .
-    "maxAmmo" - An integer value for the maximum capacity of the weapon.
-    "fireMode" - String array value. Fire modes that this weapon has. Can take the following values: 
-                 "ntgl:semi", "ntgl:auto", "ntgl:burst"(burst mode not is working yet)
-    "ammo" - String array value. Ammo that this weapon can take.
-    "category" - String value. Which tab to place the weapon in the workbench.
-    "gripType" - Responsible for the animation of holding weapons. Can take the following values: 
+        "rate" - An integer value for how fast in ticks should the weapon shoot
+        "damage" - A float value of damage caused by this weapon .
+        "maxAmmo" - An integer value for the maximum capacity of the weapon.
+        "fireMode" - String array value. Fire modes that this weapon has. Can take the following values: 
+                     "ntgl:semi", "ntgl:auto", "ntgl:burst"(burst mode not is working yet)
+        "ammo" - String array value. Ammo that this weapon can take.
+        "category" - String value. Which tab to place the weapon in the workbench.
+        "gripType" - Responsible for the animation of holding weapons. Can take the following values: 
                  "ntgl:one_handed", "ntgl:two_handed", "ntgl:mini_gun", "ntgl:bazooka"
 
-    "fireTimer": An integer value for how long (in ticks) the fire button must be pressed before the weapon will fire
-    "fullCharge": A boolean value indicating whether the fire button must be pressed for as 
+        "fireTimer": An integer value for how long (in ticks) the fire button must be pressed before the weapon will fire
+        "fullCharge": A boolean value indicating whether the fire button must be pressed for as 
                    long as specified by the "fireTimer" value to fire the weapon, or whether it can be released earlier.
                  Default value is false.
-    "oneTimeCharge" - Boolean value. Whether the fire delay should be applyed before every shot, or only one time when fire button being pressed. Works only with auto fire mode. 
+        "oneTimeCharge" - Boolean value. Whether the fire delay should be applyed before every shot, or only one time when fire button being pressed. Works only with auto fire mode. 
 
-    "enchantable" - Boolean value. If this weapon can be enchanted.
-    "equipTime" - An integer value for how fast in ticks this weapon should be equiped.
+        "enchantable" - Boolean value. If this weapon can be enchanted.
+        "equipTime" - An integer value for how fast in ticks this weapon should be equiped.
 
-    "loadingType": Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
+        "loadingType": Specifies the method of reloading the weapon: one cartridge at a time or the entire magazine
                     Can take the following values: "ntgl:per_cartridge", "ntgl:magazine",
-    "reloadAmount" Integer value. The amount of ammo to add to the weapon each reload cycle.
-    "reloadTime" - Integer value. Duration of this weapon reload.
-    "reloadStart" - Integer value. Duration of the initial reload phase.
-    "reloadEnd" - Integer value. Duration of the final reload phase.
-    "recoilAngle" - Float value. The amount of recoil this weapon produces upon firing in degrees.
-    "recoilKick" - Float value. The amount of kick this weapon produces upon firing
-    "recoilAdsReduction" - Float value. The amount of reduction applied when aiming down this weapon's sight.
-    "recoilDurationOffset" - Float value. The duration offset for recoil. This reduces the duration of recoil animation
+        "reloadAmount" Integer value. The amount of ammo to add to the weapon each reload cycle.
+        "reloadTime" - Integer value. Duration of this weapon reload.
+        "reloadStart" - Integer value. Duration of the initial reload phase.
+        "reloadEnd" - Integer value. Duration of the final reload phase.
+        "recoilAngle" - Float value. The amount of recoil this weapon produces upon firing in degrees.
+        "recoilKick" - Float value. The amount of kick this weapon produces upon firing
+        "recoilAdsReduction" - Float value. The amount of reduction applied when aiming down this weapon's sight.
+        "recoilDurationOffset" - Float value. The duration offset for recoil. This reduces the duration of recoil animation
 
-    "projectileAmount": Integer value. The amount of projectiles this weapon fires.
-    "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
-    "alwaysSpread": Boolean value. If this weapon should always spread its projectiles according to "spread" value.
+        "projectileAmount": Integer value. The amount of projectiles this weapon fires.
+        "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
+        "alwaysSpread": Boolean value. If this weapon should always spread its projectiles according to "spread" value.
 
-    "renderHud" - Boolean value. Whether to render the weapon hud when this weapon in the hands.
-    "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
+        "renderHud" - Boolean value. Whether to render the weapon hud when this weapon in the hands.
+        "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
     }
 # Projectiles
