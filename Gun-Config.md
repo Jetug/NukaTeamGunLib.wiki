@@ -23,4 +23,5 @@ The general block contains information about how the gun should work. Let's look
     "reloadStart" - Integer value. Duration of the initial reload phase.
     "reloadEnd" - Integer value. Duration of the final reload phase.
     "recoilAngle" - Float value. The amount of recoil this gun produces upon firing in degrees.
+    "recoilKick" - Float value. The amount of kick this gun produces upon firing
     
