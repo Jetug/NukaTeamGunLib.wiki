@@ -93,3 +93,12 @@ Example:
     },
 
 There are also three default sounds that will play when firing a weapon: **fire** - the default fire sound, **enchantedFire** - played if the weapon is enchanted, and **silencedFire** - played if the weapon has a silencer equipped.
+
+
+Example:
+
+    "sounds": {
+        "fire": "ntgl:item.pistol10mm.fire",
+        "silencedFire": "ntgl:item.pistol10mm.silenced_fire",
+        "enchantedFire": "ntgl:item.pistol10mm.enchanted_fire"
+    },
