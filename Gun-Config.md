@@ -82,12 +82,11 @@ You just need to write a list of IDs and assossiated with them texture locations
 "nukacraft:pistol10mm_default" means that NTGL will look for the texture by the path attests/nukacraft/textures/guns/pistol10mm/pistol10mm_default.png
 
 # Sounds
-In this block you can add sounds for your weapon
 
+In this block you can write the sound name and the associated sound id, so this sound can be played when the sound event with this name that you added to the animation is called.
+
+Example:
     "sounds": {
-        "fire": "ntgl:item.pistol10mm.fire",
         "reload": "ntgl:item.pistol45mm.reload",
         "cock": "ntgl:item.pistol45mm.cock",
-        "silencedFire": "ntgl:item.pistol10mm.silenced_fire",
-        "enchantedFire": "ntgl:item.pistol10mm.enchanted_fire"
     },
