@@ -91,3 +91,5 @@ Example:
         "reload": "ntgl:item.pistol45mm.reload",
         "cock": "ntgl:item.pistol45mm.cock",
     },
+
+There are also three default sounds that will play when firing a weapon: fire - default fire sound, enchantedFire -  called if weapon is enchanted, and  silencedFire - called if weapon has a silincer 
