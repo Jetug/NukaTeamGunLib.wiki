@@ -92,4 +92,4 @@ Example:
         "cock": "ntgl:item.pistol45mm.cock",
     },
 
-There are also three default sounds that will play when firing a weapon: fire - default fire sound, enchantedFire -  called if weapon is enchanted, and  silencedFire - called if weapon has a silincer 
+There are also three default sounds that will play when firing a weapon: **fire** - the default fire sound, **enchantedFire** - played if the weapon is enchanted, and **silencedFire** - played if the weapon has a silencer equipped.
