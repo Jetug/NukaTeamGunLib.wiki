@@ -86,6 +86,7 @@ You just need to write a list of IDs and assossiated with them texture locations
 In this block you can write the sound name and the associated sound id, so this sound can be played when the sound event with this name that you added to the animation is called.
 
 Example:
+
     "sounds": {
         "reload": "ntgl:item.pistol45mm.reload",
         "cock": "ntgl:item.pistol45mm.cock",
