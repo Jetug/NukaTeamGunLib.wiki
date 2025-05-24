@@ -102,3 +102,5 @@ Example:
         "silencedFire": "ntgl:item.pistol10mm.silenced_fire",
         "enchantedFire": "ntgl:item.pistol10mm.enchanted_fire"
     },
+
+# Modules
