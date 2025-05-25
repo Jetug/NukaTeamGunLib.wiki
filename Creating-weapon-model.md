@@ -1,5 +1,7 @@
 The first thing you need to do is download [Blockbench](https://www.blockbench.net/downloads)
-Then install the AzureLib plugin, to do this in Blockbench 
+Then install the AzureLib plugin. 
+
+To do this in Blockbench you need to:
  1) open the **File** menu in the top left corner
  2) select **Plugins...** to open the built-in plugin browser
  3) search for the plugin: AzureLib Animator
