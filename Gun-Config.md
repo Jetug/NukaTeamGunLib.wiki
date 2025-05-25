@@ -134,7 +134,7 @@ It this blcok you can add attachments to your gun.
         }
     }
 
-Also you can set aiming position for each of your scopes like this:
+You can also set the aiming position for each of your scopes like this:
 
     "modules": {
         "attachments": {
