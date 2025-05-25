@@ -132,7 +132,29 @@ It this blcok you can add attachments to your gun.
                  "hide" - Optional string array value. Bones that should be hidden when this attachment is equiped.
              }],
         }
-    },
+    }
+
+Also you can set aiming position for each of your scopes like this:
+
+    "modules": {
+        "attachments": {
+          "ntgl:scope": [
+            {
+              "name": "scope1",
+              "item": "ntgl:scope_1",
+              "xOffset": 0,
+              "yOffset": 1.1,
+              "zOffset": 0
+            },
+            {
+              "name": "scope2",
+              "item": "ntgl:scope_2",
+              "xOffset": 2.5,
+              "yOffset": 1.5,
+              "zOffset": -2
+            },
+          ],
+    }
 
 # Example
 
@@ -144,7 +166,7 @@ It this blcok you can add attachments to your gun.
         "fireTimer": 3,
         "fullCharge": true,
         "damage": 12.0,
-        "equipTime": 0,
+        "equipTime": 10,
         "reloadTime": 60,
         "reloadAmount": 1,
         "recoilAngle": 7.0,
