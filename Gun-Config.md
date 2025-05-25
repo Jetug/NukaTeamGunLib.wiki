@@ -122,11 +122,14 @@ It this blcok you can add attachments to your gun.
 
     "modules": {
         "attachments": {
-             "[attachment id]": - Here you write the id of the slot where the attachment should be placed.
-                                  Here all the slots that NTGL has by default: "ntgl:scope", "ntgl:barrel", "ntgl:muzzle", "ntgl:stock", "ntgl:grip", "ntgl:under_barrel", "ntgl:magazine". More slots can be added with addons.
+             "[attachment id]": - Here you write the id of the slot where the attachment should be placed. Here all the slots that NTGL has by default: 
+                                  "ntgl:scope", "ntgl:barrel", "ntgl:muzzle", "ntgl:stock", "ntgl:grip", "ntgl:under_barrel", "ntgl:magazine".
+                                  More slots can be added with addons.
              [{
-                 "name": "scope_1",
-                 "item": "ntgl:collimator_sight"
+                 "name" - String value. Name of the bone of your attachment in your weapon model.
+                 "item" - String value. Id of the attachment item.
+                 "bones" - Optional string array value. Bones that should be hidden when this attachment is not equiped.
+                 "hide" - Optional string array value. Bones that should be hidden when this attachment is equiped.
              }],
         }
     },
