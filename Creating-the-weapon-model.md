@@ -11,6 +11,7 @@ To do this in Blockbench you need to:
 ![plugin1](https://github.com/user-attachments/assets/a04c5caa-c31f-4bae-8ea7-5a025e3d62ea)
 ![plugin2](https://github.com/user-attachments/assets/70ab98f1-2d36-4f91-9c04-69ea831f3a34)
 
+# Creating a model
 Now you can start making your model
 
 ![model1](https://github.com/user-attachments/assets/908ad94a-3840-4c6e-8bd6-59686c6486f2)
