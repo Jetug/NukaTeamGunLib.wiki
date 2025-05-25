@@ -119,6 +119,7 @@ Contains aiming information
 
 ## Attachments
 It this blcok you can add attachments to your gun.
+
     "modules": {
         "attachments": {
              "[attachment id]": - Here you write the id of the slot where the attachment should be placed.
