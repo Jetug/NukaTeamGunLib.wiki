@@ -1,3 +1,4 @@
+# Setting up the workspace
 The first thing you need to do is download [Blockbench](https://www.blockbench.net/downloads)
 Then install the AzureLib plugin. 
 
