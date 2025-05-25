@@ -135,6 +135,7 @@ It this blcok you can add attachments to your gun.
     },
 
 # Example
+
   {
     "general": {
       "rate": 10,
