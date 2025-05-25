@@ -13,3 +13,10 @@ To do this in Blockbench you need to:
 Now you can start making your model
 
 ![model1](https://github.com/user-attachments/assets/908ad94a-3840-4c6e-8bd6-59686c6486f2)
+
+![model2](https://github.com/user-attachments/assets/68112c3a-a704-4bc1-9950-dd326de60c5d)
+
+![model3](https://github.com/user-attachments/assets/7dfb4479-0e31-42d5-965a-5480c0842c4a)
+
+![model4](https://github.com/user-attachments/assets/ffffe492-d2dc-4eba-904f-5cc68d146899)
+
