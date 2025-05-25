@@ -13,13 +13,23 @@ To do this in Blockbench you need to:
 
 # Creating a model
 Now you can start making your model
+1) Create a new AzureLib modlel: File->New->Azurelib Animated Model
 
 ![model1](https://github.com/user-attachments/assets/908ad94a-3840-4c6e-8bd6-59686c6486f2)
 
-![model2](https://github.com/user-attachments/assets/68112c3a-a704-4bc1-9950-dd326de60c5d)
-
+2) Create the model with texture
+3) Add arms
+4) Setup weapon display
 ![model3](https://github.com/user-attachments/assets/7dfb4479-0e31-42d5-965a-5480c0842c4a)
 
+# Exporting the model 
+1) Save weapon texture
+
+2) Export weapon model
+![model2](https://github.com/user-attachments/assets/68112c3a-a704-4bc1-9950-dd326de60c5d)
+
+3) Export display settings
 ![model4](https://github.com/user-attachments/assets/ffffe492-d2dc-4eba-904f-5cc68d146899)
 
-Examples of guns for NTGL: https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing
+# Example
+You can use this models as example: https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing
