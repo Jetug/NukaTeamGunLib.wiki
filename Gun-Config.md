@@ -111,8 +111,8 @@ Contains aiming information
 
     "modules": {
         "zoom": {
-          "xOffset" - position X of camera when aiming down sights
-          "yOffset" - position Y of camera when aiming down sights
-          "zOffset" - position Z of camera when aiming down sights
-          "fovModifier" - How much should the FOV change when aiming
+             "xOffset" - position X of camera when aiming down sights
+             "yOffset" - position Y of camera when aiming down sights
+             "zOffset" - position Z of camera when aiming down sights
+             "fovModifier" - How much should the FOV change when aiming
     },
