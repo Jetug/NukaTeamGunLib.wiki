@@ -167,7 +167,6 @@ It this blcok you can add attachments to your gun.
         "rounds_out"    : "cgs:gun.revolver.rounds_out"
       },
       "modules": {
-        "attachmentScreen": true,
         "zoom": {
           "xOffset": 0.0,
           "yOffset": 3.2,
