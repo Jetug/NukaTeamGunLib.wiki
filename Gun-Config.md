@@ -116,3 +116,17 @@ Contains aiming information
              "zOffset" - position Z of camera when aiming down sights
              "fovModifier" - How much should the FOV change when aiming
     },
+
+## Attachments
+It this blcok you can add attachments to your gun.
+    "modules": {
+        "attachments": {
+             "[attachment id]": - Here you write the id of the slot where the attachment should be placed.
+                                  Here all the slots that NTGL has by default: "ntgl:scope", "ntgl:barrel", "ntgl:muzzle", "ntgl:stock", "ntgl:grip", "ntgl:under_barrel", "ntgl:magazine". More slots can be added with addons.
+             [{
+                 "name": "scope_1",
+                 "item": "ntgl:collimator_sight"
+             }],
+        }
+    },
+
