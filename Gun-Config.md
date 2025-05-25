@@ -104,3 +104,6 @@ Example:
     },
 
 # Modules
+The module block consists of two sub-blocks: "zoom" and "attachments"
+
+## Zoom
