@@ -1,4 +1,5 @@
-# Animation
-First you will need to add arms.
+# Creating animations
+Go to the **Animate** tab in Blockbench, press the **Add Animation** button and create the animation named "**hold**"
 
-![arms1](https://github.com/user-attachments/assets/65179e48-52a2-4e8a-9294-25aeb22690e5)
+![animation](https://github.com/user-attachments/assets/40b4fdfd-213e-4fd8-ab00-bf53f47a152e)
+![animation2](https://github.com/user-attachments/assets/1f29454c-7ec0-4dc3-954b-24aa9f31ca77)
