@@ -18,6 +18,9 @@ inspect - Weapon inspection animation.
 
 chamber1 - Revolver drum rotation animation, you need to add animation for each rotation of the drum: chamber1, chamber2, ..., chamber[max ammo]; 
 
+If your weapon can be held in one both or in one, you can add make one handed variant for each animation, just add the suffix _one_hand to its name. Like this: hold_one_hand, shot_one_hand, etc.
+
+
 # Creating animations
 Go to the **Animate** tab in Blockbench, press the **Add Animation** button and create the animation named "**hold**"
 
