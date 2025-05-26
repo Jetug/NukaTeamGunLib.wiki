@@ -26,3 +26,7 @@ Go to the **Animate** tab in Blockbench, press the **Add Animation** button and 
 
 ![animation](https://github.com/user-attachments/assets/40b4fdfd-213e-4fd8-ab00-bf53f47a152e)
 ![animation2](https://github.com/user-attachments/assets/1f29454c-7ec0-4dc3-954b-24aa9f31ca77)
+
+Now set the hands in the right position.
+
+![animation3](https://github.com/user-attachments/assets/fa604915-0050-480d-8f13-bd9f6c464723)
