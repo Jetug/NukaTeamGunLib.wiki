@@ -1,6 +1,6 @@
 # Default animations
 Default weapon animator has list list of animations that it supports.
-But if you are making an addon, you can create your own weapon animator and animate your weapon however you like.
+If you are making an addon, you can create your own weapon animator and animate your weapon however you like.
 
 hold - Idle animation, plays when no other animation is playing.
 
