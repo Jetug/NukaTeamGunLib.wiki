@@ -1,3 +1,6 @@
+# Default animations
+
+But if you are making an addon, you can create your own weapon animator and animate your weapon however you like.
 # Creating animations
 Go to the **Animate** tab in Blockbench, press the **Add Animation** button and create the animation named "**hold**"
 
