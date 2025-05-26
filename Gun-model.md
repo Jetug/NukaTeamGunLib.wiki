@@ -29,7 +29,7 @@ Now you can start making your model
 
 ![image](https://github.com/user-attachments/assets/bc17f6e4-f5e6-4947-a1aa-7f33432a0ca1)
 
-5) Add arms. You will need them for animating.
+5) Add arms, you will need them for animating. You can copy them from one of the example models at the end of this page.
 
 ![arms1](https://github.com/user-attachments/assets/65179e48-52a2-4e8a-9294-25aeb22690e5)
 
