@@ -33,3 +33,6 @@ Set the hands in the right position.
 
 Now now you can duplicate this animation (ctrl+D) and make on its base all other animations.
 
+# Export
+When you finished all animations you can save it in file. Just click the save button at the top of the animation list.
+![animation4](https://github.com/user-attachments/assets/8ba0eb8e-f7bd-4264-b97c-552f75471b33)
