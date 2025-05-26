@@ -1,6 +1,23 @@
 # Default animations
-
+Default weapon animator has list list of animations that it supports.
 But if you are making an addon, you can create your own weapon animator and animate your weapon however you like.
+
+hold - Idle animation, plays when no other animation is playing.
+
+equip -  Plays while equipping a weapon.
+
+shot - Plays while firing a weapon.
+
+reload - Plays while reloading a weapon.
+
+hide - Plays while putting away a weapon.
+
+charge - Plays during the delay before the shot.
+
+inspect - Weapon inspection animation.
+
+chamber1 - Revolver drum rotation animation, you need to add animation for each rotation of the drum: chamber1, chamber2, ..., chamber[max ammo]; 
+
 # Creating animations
 Go to the **Animate** tab in Blockbench, press the **Add Animation** button and create the animation named "**hold**"
 
