@@ -1,4 +1,5 @@
 # Assets
+In the assets directory you place all client-side files.
 
 model file in assets/[namespace]/geo/guns/[gun name].geo.json;
 
