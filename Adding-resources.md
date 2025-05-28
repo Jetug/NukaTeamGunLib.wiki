@@ -1,7 +1,11 @@
 # Assets
 
-model file in assets/[namespace]/geo/guns/;
+model file in assets/[namespace]/geo/guns/[gun name].geo.json;
 
-animation file in assets/[namespace]/animations/guns/;
+animation file in assets/[namespace]/animations/guns/[gun name].animation.json;
 
-texture file in assets/[namespace]/textures/guns/[your gun name]/;
+texture file in assets/[namespace]/textures/guns/[gun name]/[gun name].png;
+
+display file in assets/[namespace]/models/item/[gun name].json;
+
+# Data
