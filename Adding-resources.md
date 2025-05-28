@@ -1,7 +1,7 @@
 # Assets
 
-model file in resources/assets/[namespace]/geo/guns/;
+model file in assets/[namespace]/geo/guns/;
 
-animation file in resources/assets/[namespace]/animations/guns/;
+animation file in assets/[namespace]/animations/guns/;
 
-texture file in resources/assets/[namespace]/textures/guns/[your gun name]/;
+texture file in assets/[namespace]/textures/guns/[your gun name]/;
