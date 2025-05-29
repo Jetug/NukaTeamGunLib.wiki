@@ -10,3 +10,20 @@ In the assets directory you place all your client-side files.
 5. Translation files: **assets/[namespace]/lang/item/[language code].json**
 
 # Data
+1. Weapon config: **data/[namespace]/guns/[gun_name].json**
+2. Attachment congin: **data/[namespace]/attachments/[gun_name].json**
+
+# Root
+If you are making a gun pack you need to have two files in the root of your archive: **pack.mcmeta** and **registry.json**
+
+## pack.mcmeta
+In this file you write informaion about your pack
+
+    {
+      "pack": {
+        "description": - Brief information about your packю
+        "pack_format": Pack format version (15 for Minecraft 1.20.1)
+      }
+    }
+
+More information here: https://minecraft.wiki/w/Pack.mcmeta
