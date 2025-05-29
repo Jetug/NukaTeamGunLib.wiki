@@ -17,7 +17,7 @@ In the assets directory you place all your client-side files.
 If you are making a gun pack you need to have two files in the root of your archive: **pack.mcmeta** and **registry.json**
 
 ## pack.mcmeta
-In this file you write informaion about your pack
+In this file you write information about your pack.
 
     {
       "pack": {
