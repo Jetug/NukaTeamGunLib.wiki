@@ -9,12 +9,18 @@ In the assets directory you place all your client-side files.
 4. Weapon display file: **assets/[namespace]/models/item/[gun_name].json**
 5. Translation files: **assets/[namespace]/lang/item/[language_code].json**
 
+![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
+
 # Data
 1. Weapon config: **data/[namespace]/guns/[gun_name].json**
 2. Attachment congin: **data/[namespace]/attachments/[gun_name].json**
 
+![image](https://github.com/user-attachments/assets/d76811ac-6d6e-4627-957a-335319ed1acb)
+
 # Root
 If you are making a gun pack you need to have two files in the root of your archive: **pack.mcmeta** and **registry.json**
+
+![image](https://github.com/user-attachments/assets/719a47c1-f27b-4058-8367-e5587d5840f1)
 
 ## pack.mcmeta
 In this file you write information about your pack.
@@ -45,3 +51,5 @@ If you just want to modify an existing weapon or attachment, do not write its ID
         "mypack:scope"
       ]
     }
+
+![image](https://github.com/user-attachments/assets/3e752142-a90d-4b06-88b5-66a353c42da1)
