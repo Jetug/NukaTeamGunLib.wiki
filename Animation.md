@@ -33,6 +33,15 @@ Set the hands in the right position.
 
 Now now you can duplicate this animation (ctrl+D) and make on its base all other animations.
 
+#Sounds
+To make your weapon play sounds you need to add a sound effect to your animation.
+1) Click the **Animate Effects** button
+2) Click the **+** button next to the **Sound** field in the **Effects** block
+3) Specify the sound name
+4) You can click the **Select Sound File** button and load your sound file so you can hear in in Blockbench
+
+![sounds](https://github.com/user-attachments/assets/70274f0d-2941-4d2c-9e28-1d64b31094df)
+
 # Export
 When you finished all animations you can save it in file. Just click the save button at the top of the animation list.
 ![animation4](https://github.com/user-attachments/assets/8ba0eb8e-f7bd-4264-b97c-552f75471b33)
