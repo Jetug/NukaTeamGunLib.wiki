@@ -7,7 +7,7 @@ In the assets directory you place all your client-side files.
 2. Weapon animation file: **assets/[namespace]/animations/guns/[gun_name].animation.json**
 3. Weapon texture file: **assets/[namespace]/textures/guns/[gun_name]/[gun_name].png**
 4. Weapon display file: **assets/[namespace]/models/item/[gun_name].json**
-5. Translation files: **assets/[namespace]/lang/item/[language code].json**
+5. Translation files: **assets/[namespace]/lang/item/[language_code].json**
 
 # Data
 1. Weapon config: **data/[namespace]/guns/[gun_name].json**
