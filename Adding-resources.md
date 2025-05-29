@@ -52,4 +52,3 @@ If you just want to modify an existing weapon or attachment, do not write its ID
       ]
     }
 
-![image](https://github.com/user-attachments/assets/3e752142-a90d-4b06-88b5-66a353c42da1)
