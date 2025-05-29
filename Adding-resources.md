@@ -1,4 +1,4 @@
-Now you should place the previously created files in the appropriate directories.
+Now you need to place the previously created files in the appropriate directories.
 
 # Assets
 In the assets directory you place all your client-side files.
@@ -29,3 +29,19 @@ In this file you write information about your pack.
 More information here: https://minecraft.wiki/w/Pack.mcmeta
 
 ## registry.json
+Here you write all the IDs of weapons and attachments you want to add as items. Weapons IDs in the **"guns"** block, attachments IDs in the **"attachments"** block. 
+
+If you just want to modify an existing weapon or attachment, do not write its ID here. 
+
+### Example:
+
+    {
+      "guns": [
+        "mypack:pistol",
+        "mypack:shotgun"
+      ],
+      "attachments": [
+        "mypack:drum",
+        "mypack:scope"
+      ]
+    }
