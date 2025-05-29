@@ -21,9 +21,11 @@ In this file you write informaion about your pack
 
     {
       "pack": {
-        "description": - Brief information about your packю
-        "pack_format": Pack format version (15 for Minecraft 1.20.1)
+        "description" - Brief information about your packю
+        "pack_format" - Pack format version (15 for Minecraft 1.20.1)
       }
     }
 
 More information here: https://minecraft.wiki/w/Pack.mcmeta
+
+## registry.json
