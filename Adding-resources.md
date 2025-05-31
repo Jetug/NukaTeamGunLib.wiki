@@ -3,13 +3,29 @@ Now you need to place the previously created files in the appropriate directorie
 # Assets
 In the assets directory you place all your client-side files.
 
-1. Weapon model file: **assets/[namespace]/geo/guns/[gun_name].geo.json**
-2. Weapon animation file: **assets/[namespace]/animations/guns/[gun_name].animation.json**
-3. Weapon texture file: **assets/[namespace]/textures/guns/[gun_name]/[gun_name].png**
-4. Weapon display file: **assets/[namespace]/models/item/[gun_name].json**
+1. Weapon models: **assets/[namespace]/geo/guns/[gun_name].geo.json**
+2. Weapon animationa: **assets/[namespace]/animations/guns/[gun_name].animation.json**
+3. Weapon textures: **assets/[namespace]/textures/guns/[gun_name]/[gun_name].png**
+4. Weapon display files: **assets/[namespace]/models/item/[gun_name].json**
 5. Translation files: **assets/[namespace]/lang/item/[language_code].json**
+6. Sounds: **assets/[namespace]/sounds/[sound_name].ogg**
 
 ![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
+
+Also we need to register or sounds in the sounds.json
+
+      {
+         "item.pistol.fire":                  { "subtitle": "subtitle.ntgl.fire",           "sounds": [
+            { "name": "mymod:item/pistol/fire_1" },
+            { "name": "mymod:item/pistol/fire_2" },
+            { "name": "mymod:item/pistol/fire_3" }
+         ]},
+         "item.pistol.silenced_fire":         { "subtitle": "subtitle.ntgl.fire.silenced",  "sounds": [{ "name": "mymod:item/pistol/silenced_fire" }]},
+         "item.pistol.enchanted_fire":        { "subtitle": "subtitle.ntgl.fire.enchanted", "sounds": [{ "name": "mymod:item/pistol/enchanted_fire" }]},
+         "item.pistol.reload_start":          { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_start" }]},
+         "item.pistol.reload_end":            { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_end" }]},
+         "item.pistol.cock":                  { "subtitle": "subtitle.ntgl.cock",           "sounds": [{ "name": "mymod:item/pistol/cock" }]}
+      }
 
 # Data
 1. Weapon config: **data/[namespace]/guns/[gun_name].json**
