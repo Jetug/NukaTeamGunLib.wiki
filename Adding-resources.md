@@ -12,24 +12,40 @@ In the assets directory you place all your client-side files.
 
 
 ### sounds.json
-You also need to register your sounds in the **sounds.json** file.
+You also need to register your sounds in the **sounds.json** file. You can read more about sound registration [here](https://minecraft.wiki/w/Sounds.json#References)
+
+       {
+         "[sound id]": { 
+             "subtitle": - subtitle id for this sound. NTGL has 5 defauld subtitles for weapon sounds 
+             "sounds": [
+                 {"name": "mymod:item/pistol/fire" }
+             ]
+         },
+      }
+
+Example:
 
       {
-         "item.pistol.fire":                  { "subtitle": "subtitle.ntgl.fire",           "sounds": [
-            { "name": "mymod:item/pistol/fire_1" },
-            { "name": "mymod:item/pistol/fire_2" },
-            { "name": "mymod:item/pistol/fire_3" }
-         ]},
-         "item.pistol.silenced_fire":         { "subtitle": "subtitle.ntgl.fire.silenced",  "sounds": [{ "name": "mymod:item/pistol/silenced_fire" }]},
-         "item.pistol.enchanted_fire":        { "subtitle": "subtitle.ntgl.fire.enchanted", "sounds": [{ "name": "mymod:item/pistol/enchanted_fire" }]},
-         "item.pistol.reload_start":          { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_start" }]},
-         "item.pistol.reload_end":            { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_end" }]},
-         "item.pistol.cock":                  { "subtitle": "subtitle.ntgl.cock",           "sounds": [{ "name": "mymod:item/pistol/cock" }]}
+         "item.pistol.fire": { 
+             "subtitle": "subtitle.ntgl.fire",
+             "sounds": [
+                { "name": "mymod:item/pistol/fire_1" },
+                { "name": "mymod:item/pistol/fire_2" },
+                { "name": "mymod:item/pistol/fire_3" }
+             ]
+          },
+         "item.pistol.silenced_fire":  { "subtitle": "subtitle.ntgl.fire.silenced",  "sounds": [{ "name": "mymod:item/pistol/silenced_fire" }]},
+         "item.pistol.enchanted_fire": { "subtitle": "subtitle.ntgl.fire.enchanted", "sounds": [{ "name": "mymod:item/pistol/enchanted_fire" }]},
+         "item.pistol.reload_start":   { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_start" }]},
+         "item.pistol.reload_end":     { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_end" }]},
+         "item.pistol.cock":           { "subtitle": "subtitle.ntgl.cock",           "sounds": [{ "name": "mymod:item/pistol/cock" }]}
       }
 
 ![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
 
 # Data
+The data directory is where you place your configs.
+
 1. Weapon config: **data/[namespace]/guns/[gun_name].json**
 2. Attachment congin: **data/[namespace]/attachments/[gun_name].json**
 
