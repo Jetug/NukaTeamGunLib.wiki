@@ -10,9 +10,9 @@ In the assets directory you place all your client-side files.
 5. Translation files: **assets/[namespace]/lang/item/[language_code].json**
 6. Sounds: **assets/[namespace]/sounds/[sound_name].ogg**
 
-![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
 
-Yuo also need to register your sounds in the **sounds.json** file.
+### sounds.json
+You also need to register your sounds in the **sounds.json** file.
 
       {
          "item.pistol.fire":                  { "subtitle": "subtitle.ntgl.fire",           "sounds": [
@@ -26,6 +26,8 @@ Yuo also need to register your sounds in the **sounds.json** file.
          "item.pistol.reload_end":            { "subtitle": "subtitle.ntgl.reload",         "sounds": [{ "name": "mymod:item/pistol/reload_end" }]},
          "item.pistol.cock":                  { "subtitle": "subtitle.ntgl.cock",           "sounds": [{ "name": "mymod:item/pistol/cock" }]}
       }
+
+![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
 
 # Data
 1. Weapon config: **data/[namespace]/guns/[gun_name].json**
