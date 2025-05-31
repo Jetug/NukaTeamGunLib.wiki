@@ -4,13 +4,12 @@ The NTGL gun pack is a **.zip** archive that contains assets and data for weapon
 It works similarly to vanilla Minecraft resource and data packs.
 With a gun pack you can override the assets and configs of existing weapons, attachments and ammo. Or you can create your own.
 
-
-
 # How to make a gun pack
 
 To create a gun pack you need:
 * [Make a weapon model](https://github.com/Jetug/NukaTeamGunLib/wiki/Gun-model)
 * [Animate it](https://github.com/Jetug/NukaTeamGunLib/wiki/Animation)
+* Create translation files
 
 Now that all the resources are ready, let's add them to the gun pack:
 
