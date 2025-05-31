@@ -49,4 +49,4 @@ Now you can start making your model
 ![model4](https://github.com/user-attachments/assets/ffffe492-d2dc-4eba-904f-5cc68d146899)
 
 # Example
-You can use these models as an example: https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing
+You can use [these models](https://drive.google.com/drive/folders/1rLPP5-h3PTB-kiXH0cmrYoAv2uk8_RIO?usp=sharing) as an example: 
