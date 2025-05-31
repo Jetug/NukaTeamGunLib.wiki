@@ -46,7 +46,7 @@ The general block contains information about how the weapon should work. Let's l
         "autoReload" - Boolean value. Whether this weapon should be automatically reloaded when it is empty.
     }
 # Projectiles
-The general block contains information about how projectile for each ammo that weapon takes should work.
+This block contains information about how projectile for each ammo that weapon takes should work.
 
     "projectiles"{
          "ntgl:round10mm": {
