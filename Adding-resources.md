@@ -16,39 +16,3 @@ In the assets directory you place all your client-side files.
 2. Attachment congin: **data/[namespace]/attachments/[gun_name].json**
 
 ![image](https://github.com/user-attachments/assets/d76811ac-6d6e-4627-957a-335319ed1acb)
-
-# Root
-If you are making a gun pack you need to have two files in the root of your archive: **pack.mcmeta** and **registry.json**
-
-![image](https://github.com/user-attachments/assets/719a47c1-f27b-4058-8367-e5587d5840f1)
-
-## pack.mcmeta
-In this file you write information about your pack.
-
-    {
-      "pack": {
-        "description" - Brief information about your packю
-        "pack_format" - Pack format version (15 for Minecraft 1.20.1)
-      }
-    }
-
-More information here: https://minecraft.wiki/w/Pack.mcmeta
-
-## registry.json
-Here you write all the IDs of weapons and attachments you want to add as items. Weapons IDs in the **"guns"** block, attachments IDs in the **"attachments"** block. 
-
-If you just want to modify an existing weapon or attachment, do not write its ID here. 
-
-### Example:
-
-    {
-      "guns": [
-        "mypack:pistol",
-        "mypack:shotgun"
-      ],
-      "attachments": [
-        "mypack:drum",
-        "mypack:scope"
-      ]
-    }
-
