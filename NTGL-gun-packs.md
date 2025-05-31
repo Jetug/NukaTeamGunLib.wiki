@@ -24,7 +24,7 @@ In this file you write information about your pack.
       }
     }
 
-More information here: https://minecraft.wiki/w/Pack.mcmeta
+More information [here](https://minecraft.wiki/w/Pack.mcmeta).
 
 ## registry.json
 Here you write all the IDs of weapons, attachments and ammo you want to add as items. Weapons IDs in the **"guns"** block, attachments IDs in the **"attachments"** block, ammo IDs in the **"ammo"** block. 
