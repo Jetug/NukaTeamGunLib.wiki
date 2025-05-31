@@ -12,16 +12,14 @@ In the assets directory you place all your client-side files.
 
 
 ### sounds.json
-You also need to register your sounds in the **sounds.json** file. You can read more about sound registration [here](https://minecraft.wiki/w/Sounds.json#References)
+You also need to register your sounds in the **sounds.json** file. 
 
-       {
-         "[sound id]": { 
-             "subtitle": - subtitle id for this sound. NTGL has 5 defauld subtitles for weapon sounds 
-             "sounds": [
-                 {"name": "mymod:item/pistol/fire" }
-             ]
-         },
-      }
+      "[sound id]": { 
+         "subtitle": - Subtitle id for this sound event. You can create your own subtitles or use one that already exists in NTGL: 
+                       subtitle.ntgl.fire.silenced, subtitle.ntgl.fire.enchanted, subtitle.ntgl.reload and subtitle.ntgl.cock
+         "sounds": Array of the sound files
+      },
+      You can read more about sound registration [here](https://minecraft.wiki/w/Sounds.json#References)
 
 Example:
 
