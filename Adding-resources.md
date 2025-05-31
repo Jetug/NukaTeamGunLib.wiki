@@ -12,7 +12,7 @@ In the assets directory you place all your client-side files.
 
 ![image](https://github.com/user-attachments/assets/4e5d551a-2abb-44a5-a495-bea0ed5ba036)
 
-Also we need to register or sounds in the sounds.json
+Yuo also need to register your sounds in the **sounds.json** file.
 
       {
          "item.pistol.fire":                  { "subtitle": "subtitle.ntgl.fire",           "sounds": [
