@@ -3,12 +3,14 @@ Now you need to place the previously created files in the appropriate directorie
 # Assets
 In the assets directory you place all your client-side files.
 
-1. Weapon models: **assets/[namespace]/geo/guns/[gun_name].geo.json**
-2. Weapon animationa: **assets/[namespace]/animations/guns/[gun_name].animation.json**
-3. Weapon textures: **assets/[namespace]/textures/guns/[gun_name]/[gun_name].png**
-4. Weapon display files: **assets/[namespace]/models/item/[gun_name].json**
-5. Translation files: **assets/[namespace]/lang/item/[language_code].json**
-6. Sounds: **assets/[namespace]/sounds/[sound_name].ogg**
+* **Weapon models**:         assets/[namespace]/geo/guns/[gun_name].geo.json
+* **Weapon animations**: assets/[namespace]/animations/guns/[gun_name].animation.json
+* **Weapon textures**: assets/[namespace]/textures/guns/[gun_name]/[gun_name].png
+* **Attachment textures**: assets/[namespace]/textures/attachments/[attachment_name].png
+* **Ammo textures**: assets/[namespace]/textures/ammo/[ammo name].png
+* **Item models and weapon display files**: **assets/[namespace]/models/item/[gun_name].json
+* **Translation files**: assets/[namespace]/lang/item/[language_code].json
+* **Sounds**: assets/[namespace]/sounds/[sound_name].ogg
 
 
 ### sounds.json
