@@ -3,15 +3,14 @@ Now you need to place the previously created files in the appropriate directorie
 # Assets
 In the assets directory you place all your client-side files.
 
-* **Weapon models**: assets/[namespace]/geo/guns/[gun_name].geo.json
-* **Weapon animations**: assets/[namespace]/animations/guns/[gun_name].animation.json
-* **Weapon textures**: assets/[namespace]/textures/guns/[gun_name]/[gun_name].png
-* **Attachment textures**: assets/[namespace]/textures/attachments/[attachment_name].png
-* **Ammo textures**: assets/[namespace]/textures/ammo/[ammo name].png
-* **Item models and weapon display files**: **assets/[namespace]/models/item/[gun_name].json
-* **Translation files**: assets/[namespace]/lang/item/[language_code].json
-* **Sounds**: assets/[namespace]/sounds/[sound_name].ogg
-
+* **Weapon models**: assets/[namespace]/geo/guns/
+* **Weapon animations**: assets/[namespace]/animations/guns/
+* **Weapon textures**: assets/[namespace]/textures/guns/[gun_name]/
+* **Attachment textures**: assets/[namespace]/textures/attachments/
+* **Ammo textures**: assets/[namespace]/textures/ammo/
+* **Item models and weapon display files**: **assets/[namespace]/models/item/
+* **Translation files**: assets/[namespace]/lang/item/
+* **Sounds**: assets/[namespace]/sounds/
 
 ### sounds.json
 You also need to register your sounds in the **sounds.json** file. 
@@ -46,7 +45,8 @@ Example:
 # Data
 The data directory is where you place your configs.
 
-1. Weapon config: **data/[namespace]/guns/[gun_name].json**
-2. Attachment congin: **data/[namespace]/attachments/[gun_name].json**
+* Weapon config: **data/[namespace]/guns/
+* Attachment congin: **data/[namespace]/attachments/
+* Recipes: **data/[namespace]/recipes/
 
 ![image](https://github.com/user-attachments/assets/d76811ac-6d6e-4627-957a-335319ed1acb)
