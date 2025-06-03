@@ -9,7 +9,7 @@ With a gun pack you can override the assets and configs of existing weapons, att
 To create a gun pack you need:
 * [Make a weapon model](https://github.com/Jetug/NukaTeamGunLib/wiki/Gun-model)
 * [Animate it](https://github.com/Jetug/NukaTeamGunLib/wiki/Animation)
-* Create translation files
+* [Create translation files](https://minecraft.wiki/w/Resource_pack#Language)
 
 Now that all the resources are ready, let's add them to the gun pack:
 
