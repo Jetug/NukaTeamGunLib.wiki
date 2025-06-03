@@ -21,3 +21,4 @@ Here's an example of how it should look like:
     }
 
 # Minecraft recipes
+How to make vanilla Minecraft recipe you can read [here](https://minecraft.wiki/w/Recipe)
