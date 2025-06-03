@@ -37,14 +37,16 @@ Now you can start making your model
 
 ![model3](https://github.com/user-attachments/assets/7dfb4479-0e31-42d5-965a-5480c0842c4a)
 
-# Exporting the model 
-1) Save weapon texture
+# Exporting the model
+1) Save weapon textures
 
-2) Export weapon model
+![image](https://github.com/user-attachments/assets/1f63340f-595d-4e70-9260-c8aa45004bfe)
+
+2) Export weapon model: File->Export->Export Azurelib .geo Model 
 
 ![model2](https://github.com/user-attachments/assets/68112c3a-a704-4bc1-9950-dd326de60c5d)
 
-3) Export display settings
+3) Export display settings: File->Export->Export Azurelib Display Settings
 
 ![model4](https://github.com/user-attachments/assets/ffffe492-d2dc-4eba-904f-5cc68d146899)
 
