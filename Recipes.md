@@ -1,6 +1,7 @@
 # Workbench recipes
 To make your item craftable on the NTGL workbench you need to write a recipe file for it.
-Here example of how it should lok like:
+
+Here's an example of how it should look like:
 
     {
       "type": "ntgl:workbench",
