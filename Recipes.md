@@ -19,3 +19,5 @@ Here's an example of how it should look like:
         "item": "nukacraft:revolver"
       }
     }
+
+# Minecraft recipes
