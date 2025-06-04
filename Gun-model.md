@@ -17,23 +17,27 @@ Now you can start making your model
 
 ![model1](https://github.com/user-attachments/assets/908ad94a-3840-4c6e-8bd6-59686c6486f2)
 
-2) Create the model
+2) Create your weapon model
 
-![model5](https://github.com/user-attachments/assets/7dee1c5b-e55f-4358-bb1a-a1a95ace07ac)
+![model5](https://github.com/user-attachments/assets/7dee1c5b-e55f-4358-bb1a-a1a95ace07ac )
 
-3) Create texture
+3) Model attachments if your weapon needs them. Each attachment should be in a separate group.
+
+![image](https://github.com/user-attachments/assets/61dcf09a-6d27-4499-8acf-29d03a7cb9d4)
+
+4) Create texture
 
 ![texture1](https://github.com/user-attachments/assets/d1ac7ff5-4e4d-4ece-bca7-cb4693f6f256)
 
-4) You can add glowing texture. Just create separate texture and add _glowmask at the end of its name.
+5) You can add glowing texture. Just create separate texture and add _glowmask at the end of its name.
 
 ![image](https://github.com/user-attachments/assets/bc17f6e4-f5e6-4947-a1aa-7f33432a0ca1)
 
-5) Add arms, you will need them for animating. You can copy them from one of the example models at the end of this page.
+6) Add arms, you will need them for animating. You can copy them from one of the example models at the end of this page.
 
 ![arms1](https://github.com/user-attachments/assets/65179e48-52a2-4e8a-9294-25aeb22690e5)
 
-6) Setup weapon display
+7) Setup weapon display
 
 ![model3](https://github.com/user-attachments/assets/7dfb4479-0e31-42d5-965a-5480c0842c4a)
 
