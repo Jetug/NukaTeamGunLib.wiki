@@ -39,7 +39,7 @@ Here you write all the weapon, attachment and ammo IDs you want to add as items.
 
 If you just want to modify an existing weapon or attachment, do not write its ID here. 
 
-### Example:
+**Example:**
 
     {
       "guns": [
