@@ -37,7 +37,7 @@ The general block contains information about how the weapon should work. Let's l
         "recoilKick" - Float value. The amount of kick this weapon produces upon firing.
         "recoilAdsReduction" - Float value. The amount of reduction applied when aiming down this weapon's sight.
         "recoilDurationOffset" - Float value. The duration offset for recoil. This reduces the duration of recoil animation.
-
+        "ammoPerShot" - Integer value. Amount of ammo consumed per shot.
         "projectileAmount": Integer value. The amount of projectiles this weapon fires.
         "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
         "alwaysSpread": Boolean value. If this weapon should always spread its projectiles according to "spread" value.
