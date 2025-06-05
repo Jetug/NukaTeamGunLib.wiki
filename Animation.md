@@ -33,7 +33,7 @@ Set the hands in the right position.
 Now now you can duplicate this animation (ctrl+D) and make on its base all other animations.
 
 # Sounds
-To make your weapon play sounds you need to add a sound effect to your animation.
+To make your weapon play sounds, you need to add a sound effects to your animation.
 1) Click the **Animate Effects** button
 2) Click the **+** button next to the **Sound** field in the **Effects** block
 3) Specify the sound name
