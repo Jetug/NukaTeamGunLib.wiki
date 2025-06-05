@@ -1,4 +1,4 @@
-To setup your gun you need to write a gun config. 
+To setup your weapon you need to write a gun config. 
 The config consists of several blocks: general{} projectiles{} textures{} sounds{} modules{}
 
 Let's look at each block.
