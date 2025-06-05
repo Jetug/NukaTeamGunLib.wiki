@@ -18,9 +18,8 @@ Now that all the resources are ready, let's make the gun pack:
 * Create a root folder where you gonna put all your resources
 * In your root folder create two subfolder **assets** and **data**
 * Add resources to your gun pack as described on this page [this page](https://github.com/Jetug/NukaTeamGunLib/wiki/Adding-resources)
-* Create two text files in the root folder **pack.mcmeta** and **registry.json**
-* Fill out these files using the example below.
-
+* Create two text files in the root folder: **pack.mcmeta** and **registry.json**
+* Fill these files using the example below.
 
 ## pack.mcmeta
 In this file you write information about your pack.
