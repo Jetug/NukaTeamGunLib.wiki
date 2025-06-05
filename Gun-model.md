@@ -1,8 +1,7 @@
 # Setting up the workspace
-The first thing you need to do is download [Blockbench](https://www.blockbench.net/downloads)
-Then install the AzureLib plugin. 
+The first thing you need to do is download [Blockbench](https://www.blockbench.net/downloads).
 
-To do this in Blockbench you need to:
+Then you need to install the AzureLib plugin. To do this in Blockbench you need to:
  1) open the **File** menu in the top left corner
  2) select **Plugins...** to open the built-in plugin browser
  3) search for the plugin: **AzureLib Animator**
@@ -25,11 +24,11 @@ Now you can start making your model
 
 ![image](https://github.com/user-attachments/assets/61dcf09a-6d27-4499-8acf-29d03a7cb9d4)
 
-4) Create texture
+4) Create a texture
 
 ![texture1](https://github.com/user-attachments/assets/d1ac7ff5-4e4d-4ece-bca7-cb4693f6f256)
 
-5) You can add glowing texture. Just create separate texture and add _glowmask at the end of its name.
+5) You can make a glowing layer for your weapon. Just create a separate texture and add _glowmask at the end of its name.
 
 ![image](https://github.com/user-attachments/assets/bc17f6e4-f5e6-4947-a1aa-7f33432a0ca1)
 
@@ -37,12 +36,12 @@ Now you can start making your model
 
 ![arms1](https://github.com/user-attachments/assets/65179e48-52a2-4e8a-9294-25aeb22690e5)
 
-7) Setup weapon display
+7) Setup your weapon displays
 
 ![model3](https://github.com/user-attachments/assets/7dfb4479-0e31-42d5-965a-5480c0842c4a)
 
 # Exporting the model
-1) Save weapon textures
+1) Save textures
 
 ![image](https://github.com/user-attachments/assets/1f63340f-595d-4e70-9260-c8aa45004bfe)
 
