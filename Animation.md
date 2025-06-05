@@ -1,5 +1,5 @@
 # Default animations
-Default weapon animator has list list of animations that it supports.
+Default weapon animator has a list of animations that it supports.
 If you are making an addon, you can create your own weapon animator and animate your weapon however you like.
 
 hold - Idle animation, plays when no other animation is playing.
@@ -18,8 +18,7 @@ inspect - Weapon inspection animation.
 
 chamber1 - Revolver drum rotation animation, you need to add animation for each rotation of the drum: chamber1, chamber2, ..., chamber[max ammo]; 
 
-If your weapon can be held in one both hands and in one hand, you can add make one handed variant for each animation, just add the suffix _one_hand to its name. Like this: hold_one_hand, shot_one_hand, etc.
-
+If your weapon can be held in both hands or in one hand, you can add one handed variant for each animation, just add the suffix _one_hand to its name. Like this: hold_one_hand, shot_one_hand, etc.
 
 # Creating animations
 Go to the **Animate** tab in Blockbench, press the **Add Animation** button and create the animation named "**hold**"
