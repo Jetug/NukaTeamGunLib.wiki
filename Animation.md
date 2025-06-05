@@ -42,5 +42,5 @@ To make your weapon play sounds, you need to add a sound effects to your animati
 ![sounds](https://github.com/user-attachments/assets/70274f0d-2941-4d2c-9e28-1d64b31094df)
 
 # Export
-When you finished all animations you can save it in file. Just click the save button at the top of the animation list.
+Once you have finished all the animations, you can save them to a file. Just click the save button at the top of the animation list.
 ![animation4](https://github.com/user-attachments/assets/8ba0eb8e-f7bd-4264-b97c-552f75471b33)
