@@ -50,7 +50,9 @@ This block contains information about how projectile for each ammo that weapon t
 
     "projectiles"{
          "ntgl:round10mm": {
-              "type" - String value. Default value is "ntgl:standard" 
+              "type" - String value. Ammo type, responsible for the ammo icon on the weapon hud. 
+                       NTGL has following damage types "ntgl:standard", "ntgl:piercing",  "ntgl:slug",  "ntgl:buckshot", "ntgl:incendiary", "ntgl:laser", "ntgl:tesla", "ntgl:energetic", "ntgl:explosive", "ntgl:explosive_incendiary", "ntgl:fire". 
+                       Default value is "ntgl:standard" 
               "damageType" - String value. The damage type that will be applied to the target.
                              NTGL has following damage types "ntgl:bullet", "ntgl:energy", "ntgl:explosive", "ntgl:fire". 
                              Default value is "ntgl:bullet".
