@@ -45,8 +45,8 @@ Example:
 # Data
 The data directory is where you place your configs.
 
-* Weapon config: **data/[namespace]/guns/
-* Attachment congin: **data/[namespace]/attachments/
-* Recipes: **data/[namespace]/recipes/
+* Weapon config: **data/[namespace]/guns/**
+* Attachment congin: **data/[namespace]/attachments/**
+* Recipes: **data/[namespace]/recipes/**
 
 ![image](https://github.com/user-attachments/assets/d76811ac-6d6e-4627-957a-335319ed1acb)
