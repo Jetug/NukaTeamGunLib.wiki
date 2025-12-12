@@ -8,6 +8,7 @@ The general block contains information about how the weapon should work. Let's l
 
 
     "general": {
+        "action" - What action should the weapon do when used. NTGL has following weapon actions: "ntgl:shot", "ntgl:melee", "ntgl:throw",
         "rate" - An integer value for how fast in ticks should the weapon shoot.
         "damage" - A float value of damage caused by this weapon .
         "maxAmmo" - An integer value for the maximum capacity of the weapon.
