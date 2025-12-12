@@ -49,29 +49,34 @@ The general block contains information about how the weapon should work. Let's l
 # Projectiles
 This block contains information about how projectile for each ammo that weapon takes should work.
 
-    "projectiles"{
+    "ammoData"{
          "ntgl:round10mm": {
-              "type" - String value. Ammo type, responsible for the ammo icon on the weapon hud. 
+              "ammo": {
+                  "type" - String value. Ammo type, responsible for the ammo icon on the weapon hud. 
                        NTGL has following damage types "ntgl:standard", "ntgl:piercing",  "ntgl:slug",  "ntgl:buckshot", "ntgl:incendiary", "ntgl:laser", "ntgl:tesla", "ntgl:energetic", "ntgl:explosive", "ntgl:explosive_incendiary", "ntgl:fire". 
                        Default value is "ntgl:standard" 
-              "damageType" - String value. The damage type that will be applied to the target.
+                  "counter": Ammo counter type: "ntgl:number", "ntgl:percent" or "ntgl:bar"
+              }
+              "projectile"{
+                  "damageType" - String value. The damage type that will be applied to the target.
                              NTGL has following damage types "ntgl:bullet", "ntgl:energy", "ntgl:explosive", "ntgl:fire". 
                              Default value is "ntgl:bullet".
-              "projectile" - String value. What projectile should be spawned when fired.
+                 "projectile" - String value. What projectile should be spawned when fired.
                              NTGL has following projectiles: "ntgl:bullet", "ntgl:grenade", "ntgl:missile", "ntgl:laser", "ntgl:tesla", "ntgl:fire", "ntgl:continuous_laser"
                              Default value is "ntgl:bullet" 
-              "damage" - Float value. Damage multiplier.
-              "visible" - Boolean value. Whether the projectile should be renered.
-              "size" - Float value. The size of the projectile's hitbox.
-              "speed" - Float value. Projectile's speed.
-              "damageReduceOverLife" - Boolean value. If the damage should reduce the further the projectile travels.
-              "gravity" - Boolean value. If gravity should be applied to the projectile.
-              "magazineMode" - Boolean value. Should this weapon consume the durability of the ammo item or should it consume the item itself? 
+                 "damage" - Float value. Damage multiplier.
+                 "visible" - Boolean value. Whether the projectile should be renered.
+                 "size" - Float value. The size of the projectile's hitbox.
+                 "speed" - Float value. Projectile's speed.
+                 "damageReduceOverLife" - Boolean value. If the damage should reduce the further the projectile travels.
+                 "gravity" - Boolean value. If gravity should be applied to the projectile.
+                 "magazineMode" - Boolean value. Should this weapon consume the durability of the ammo item or should it consume the item itself? 
                               Default value is false.
-              "gravity" - Boolean value. If gravity should be applied to the projectile.
-              "life" - Boolean value. The amount of ticks before this projectile is removed.
-              "projectileAmount" - Integer value. The amount of projectiles this weapon fires.
-              "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
+                 "gravity" - Boolean value. If gravity should be applied to the projectile.
+                 "life" - Boolean value. The amount of ticks before this projectile is removed.
+                 "projectileAmount" - Integer value. The amount of projectiles this weapon fires.
+                 "spread" - Float value. The maximum amount of degrees applied to the initial pitch and yaw direction of the fired projectile.
+             }
          }
          "ntgl:round10mm_piercing": {
               ...
