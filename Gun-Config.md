@@ -193,6 +193,42 @@ You can also set the aiming position for each of your scopes like this:
           "cgs:round_10mm"
         ]
       },
+      "ammoData": {
+        "cgs:round_revolver": {
+          "projectile": {
+            "visible": true,
+            "damage": 8.0,
+            "size": 0.2,
+            "speed": 20.0,
+            "life": 180
+          }
+        },
+        "cgs:round_revolver_piercing": {
+          "ammo": {
+            "type": "ntgl:piercing"
+          },
+          "projectile":{
+            "visible": true,
+            "pierceLevel": 2,
+            "damage": 12.0,
+            "size": 0.2,
+            "speed": 20.0,
+            "life": 180
+          }
+        }
+      },
+      "modes": {
+        "ntgl:secondary": {
+          "general": {
+            "action": "ntgl:scope"
+          },
+          "zoom": {
+            "offset": [-0.05, 3.6, 0.0],
+            "fovModifier": 0.7,
+            "movementModifier": 0.5
+          }
+        }
+      },
       "textures": {
         "default" : "cgs:revolver"
       },
